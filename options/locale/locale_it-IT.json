@@ -2127,7 +2127,7 @@
   "admin.config.enable_openid_signin": "Attiva l'accesso tramite OpenID",
   "admin.config.show_registration_button": "Mostra Pulsane Registrazione",
   "admin.config.require_sign_in_view": "Richiedi l'accesso per visualizzare le pagine",
-  "admin.config.mail_notify": "Attila le notifiche Email",
+  "admin.config.mail_notify": "Attiva le notifiche Email",
   "admin.config.enable_captcha": "Attiva CAPTCHA",
   "admin.config.active_code_lives": "Attiva Vita del Codice",
   "admin.config.reset_password_code_lives": "Recupera il codice di scadenza del tempo del tuo account",
